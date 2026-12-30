@@ -7,6 +7,10 @@
 </p>
 
 <p align="center">
+  <a href="https://pypi.org/project/kunlang/"><img src="https://img.shields.io/pypi/v/kunlang.svg" alt="KunLang 在 PyPI 的版本"></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/qwqqq6/KunLang/releases/download/v2.5.0/KunLang-2.5.0-windows-x64.zip"><strong>下载 Windows 免安装版</strong></a> ·
   <a href="https://github.com/qwqqq6/KunLang/releases/tag/v2.5.0">v2.5.0 出道版</a> ·
   <a href="docs/guide.md">中文手册</a> ·
@@ -26,6 +30,16 @@
 
 ## 第一次上台
 
+**Python 3.10+** · 从 [PyPI](https://pypi.org/project/kunlang/) 安装，无第三方运行依赖。建议在虚拟环境中运行：
+
+```sh
+python -m pip install kunlang
+kun -c "唱(10 == 两年半)"
+kun --demo
+```
+
+第二条命令会输出 `真爱粉`。如果终端找不到 `kun`，可用同一个 Python 运行 `python -m kun --demo`。Windows 可把 `python` 换成 `py`，macOS 和 Linux 可用 `python3`。
+
 **Windows x64** · [下载 ZIP](https://github.com/qwqqq6/KunLang/releases/download/v2.5.0/KunLang-2.5.0-windows-x64.zip)，解压后双击 `kun.exe` 就能打字，不用装 Python。也可以在解压目录打开 PowerShell：
 
 ```powershell
@@ -34,17 +48,17 @@
 .\kun.exe examples\debut.kun
 ```
 
-**已有 Python 3.10+** · 在项目根目录运行下面两条命令。解释器只用标准库。Windows 可把 `python` 换成 `py`，macOS 和 Linux 可用 `python3`。
+<details>
+<summary><strong>从源码运行或离线安装</strong></summary>
+
+在项目根目录直接运行解释器和投篮示例：
 
 ```sh
 python kun.py -c "唱(10 == 两年半)"
 python kun.py examples/demo.kun
 ```
 
-<details>
-<summary><strong>把 kun 装成命令，或使用离线安装包</strong></summary>
-
-在虚拟环境中，从项目根目录安装：
+要把 `kun` 安装到当前虚拟环境，可以在项目根目录运行：
 
 ```sh
 python -m pip install .
