@@ -1,0 +1,4 @@
+include examples/*.kun
+include docs/*.md
+include tools/build_windows.py
+include tests/*.py

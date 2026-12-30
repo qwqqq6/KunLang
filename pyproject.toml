@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kunlang"
+dynamic = ["version"]
+description = "坤语言 · 只因语言，使用 2.5 进制和精确分数的中文脚本语言"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+keywords = ["kunlang", "interpreter", "esolang", "chinese"]
+
+[project.scripts]
+kun = "kun:cli"
+
+[project.urls]
+Repository = "https://github.com/qwqqq6/KunLang"
+
+[tool.setuptools]
+py-modules = ["kun"]
+
+[tool.setuptools.dynamic]
+version = {attr = "kun.VERSION"}
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
