@@ -6,16 +6,28 @@ build-backend = "setuptools.build_meta"
 name = "kunlang"
 dynamic = ["version"]
 description = "坤语言 · 只因语言，使用 2.5 进制和精确分数的中文脚本语言"
-readme = "README.md"
+readme = "docs/pypi.md"
 requires-python = ">=3.10"
 dependencies = []
-keywords = ["kunlang", "interpreter", "esolang", "chinese"]
+keywords = ["kunlang", "interpreter", "esolang", "chinese", "坤语言", "只因语言"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Education",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Software Development :: Interpreters",
+]
 
 [project.scripts]
 kun = "kun:cli"
 
 [project.urls]
+Homepage = "https://github.com/qwqqq6/KunLang"
+Documentation = "https://github.com/qwqqq6/KunLang/blob/main/docs/guide.md"
 Repository = "https://github.com/qwqqq6/KunLang"
+Issues = "https://github.com/qwqqq6/KunLang/issues"
+Changelog = "https://github.com/qwqqq6/KunLang/releases"
 
 [tool.setuptools]
 py-modules = ["kun"]
